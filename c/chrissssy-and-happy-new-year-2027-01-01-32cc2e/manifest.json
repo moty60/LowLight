@@ -1,8 +1,8 @@
 {
-  "title": "Christmas Wholesome shoot (;  \u2014 Gallery",
+  "title": "Chrissssy and happy new year (;  \u2014 Gallery",
   "subtitle": "Delivered 2027-01-01 \u00b7 Lowlight Studio",
   "note": "These are your final edits. Please avoid heavy filters that significantly change the delivered look.",
-  "zipName": "christmas-wholesome-shoot-lowlight.zip",
+  "zipName": "chrissssy-and-happy-new-year-lowlight.zip",
   "openFolder": "./full/",
   "images": [
     {
@@ -109,6 +109,26 @@
       "url": "./full/021.jpg",
       "filename": "021.jpg",
       "thumb": "./thumbs/021.jpg"
+    },
+    {
+      "url": "./full/022.jpg",
+      "filename": "022.jpg",
+      "thumb": "./thumbs/022.jpg"
+    },
+    {
+      "url": "./full/023.jpg",
+      "filename": "023.jpg",
+      "thumb": "./thumbs/023.jpg"
+    },
+    {
+      "url": "./full/024.jpg",
+      "filename": "024.jpg",
+      "thumb": "./thumbs/024.jpg"
+    },
+    {
+      "url": "./full/025.jpg",
+      "filename": "025.jpg",
+      "thumb": "./thumbs/025.jpg"
     }
   ]
 }
